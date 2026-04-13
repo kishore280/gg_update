@@ -4,6 +4,14 @@ All notable changes to `gg_updater` will be documented in this file.
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.0] - 2026-04-13
+
+### Changed
+- Bump `package_info_plus` to `^10.0.0` — resolves dependency conflict with consumers that require v10
+- Raise minimum Dart SDK to `>=3.11.0` and Flutter to `>=3.41.6` (required by `package_info_plus` 10.0.0 / win32 6.0.0 transitive dep)
+- Bump Android Gradle Plugin to `8.12.1` (required by `package_info_plus` 9.0.0+)
+- No API changes — `PackageInfo.fromPlatform()` usage is identical across v8–v10
+
 ## [1.3.6] - 2026-03-23
 
 ### Changed
