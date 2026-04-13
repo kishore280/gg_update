@@ -1,6 +1,6 @@
 name: gg_updater
 description: In-app update system for GG apps. Check → Download → Install.
-version: 1.4.0
+version: 1.4.1
 
 environment:
   sdk: '>=3.11.0 <4.0.0'
@@ -12,7 +12,7 @@ dependencies:
   crypto: ^3.0.7
   dio: ^5.9.2
   path_provider: ^2.1.5
-  package_info_plus: ^10.0.0
+  package_info_plus: ">=9.0.0 <11.0.0"
 
 
 flutter:

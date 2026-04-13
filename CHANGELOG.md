@@ -4,6 +4,11 @@ All notable changes to `gg_updater` will be documented in this file.
 
 This project follows [Semantic Versioning](https://semver.org/).
 
+## [1.4.1] - 2026-04-13
+
+### Changed
+- Widen `package_info_plus` constraint to `">=9.0.0 <11.0.0"` — apps on v9 no longer need to upgrade to v10 to use this package
+
 ## [1.4.0] - 2026-04-13
 
 ### Changed
